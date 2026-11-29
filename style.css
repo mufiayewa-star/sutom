@@ -1,0 +1,18 @@
+.cellule {
+    background-color: rgb(70, 6, 248);
+    border: 1px solid #000000;
+}
+
+.grille {
+    display: grid;
+    width: 50vw;
+    height: 50vh;
+    grid-template-columns: repeat(7, 1fr);
+    grid-template-rows: repeat(6, 1fr);
+    gap: 1px
+}
+
+.align-center {
+    margin: 0 auto;
+    margin-top: 10vh;
+}
